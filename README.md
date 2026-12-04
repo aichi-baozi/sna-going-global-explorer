@@ -1,7 +1,8 @@
 # SNA for Going Global — Public Explorer
 
 Interactive teaching explorer for the HKU MBA guest talk (5 December 2026):
-business, technology, organisation — the iron triangle, in Traditional Chinese.
+business, technology, organisation — the iron triangle.
+Bilingual labels: English + Simplified Chinese.
 
 - `index.html` — open it in any browser, no install, works offline.
 - All data is synthetic: DEMO Co., 120 people, 7 departments. No real person,
